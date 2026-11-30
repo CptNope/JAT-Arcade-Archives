@@ -2,6 +2,8 @@
 
 A walk-through 3D museum of video game history, built with three.js. Every machine in the hall is playable.
 
+**Discord:** chat and voice in **#jat-arcade-archives** on the [Jeremy Anderson Tech server](https://discord.gg/eXWcYpUf4T) (a voice channel too).
+
 Visitors arrive facing **The Pioneers (1947–1962)**, then turn around to **The Golden Age (1972–1989)**. A doorway on the east wall leads to **The Mainframe Era (1951–1976)**, one on the west wall to **Experiments & Prototypes (1948–1977)**, two on the north wall to **The Arcade Boom (1976–1981)** and **Home Computers & Consoles (1980–1984)**, and one on the south wall to **The 8-Bit Console Era (1983–1989)**.
 
 | Year | Exhibit | Machine model | Playable game |
